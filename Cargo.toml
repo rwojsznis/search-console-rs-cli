@@ -19,7 +19,7 @@ percent-encoding = "2.3.2"
 # Already in the tree through rustls (ureq's TLS). It signs the service
 # account JWT and hashes the PKCE verifier (decision 6).
 ring = "0.17.14"
-serde_json = { version = "1.0.154", features = ["preserve_order"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
 time = { version = "0.3.55", default-features = false, features = ["std", "parsing", "formatting", "macros"] }
 ureq = "3.5.1"
 url = "2.5.8"
